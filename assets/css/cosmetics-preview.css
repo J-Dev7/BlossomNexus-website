@@ -1,0 +1,405 @@
+.nexus-cosmetics-preview {
+  background: #10131c;
+  color: #f2f5fa;
+  border: 1px solid #ffffff24;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.nexus-cosmetics-preview * {
+  box-sizing: border-box;
+}
+
+.nexus-cosmetics-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  gap: 10px;
+  color: #a0aabb;
+  font: 11px/1.4 system-ui, sans-serif;
+}
+
+.nexus-cosmetics-toolbar button {
+  font: 11px/1.4 system-ui, sans-serif;
+  color: #d6e8ff;
+  background: #19263a;
+  border: 1px solid #384357;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nexus-cosmetics-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.nexus-cosmetics-screen {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 600px;
+  height: 370px;
+  transform: scale(var(--nexus-cosmetics-scale, 1));
+  transform-origin: top left;
+  background: #070a12ee;
+  border-radius: 8px;
+  font: 9px/1.35 monospace;
+  color: #f2f5fa;
+  overflow: hidden;
+}
+
+.nexus-cosmetics-screen button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.nexus-cosmetics-screen button:focus-visible,
+.nexus-cosmetics-toolbar button:focus-visible {
+  outline: 2px solid #7fdfff;
+  outline-offset: 2px;
+}
+
+.nexus-cosmetics-sidebar {
+  position: absolute;
+  width: 170px;
+  height: 100%;
+  background: #121827f0;
+  border-right: 1px solid #273247;
+}
+
+.nexus-cosmetics-brand {
+  height: 64px;
+  text-align: center;
+  padding-top: 5px;
+}
+
+.nexus-cosmetics-brand img {
+  display: block;
+  margin: 0 auto 4px;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.nexus-cosmetics-brand span {
+  color: #b8c5d8;
+  font-family: NexusSmallCaps, sans-serif;
+}
+
+.nexus-cosmetics-group-label {
+  color: #728198;
+  margin: 16px 16px 8px;
+  font-family: NexusSmallCaps, sans-serif;
+}
+
+.nexus-cosmetics-sidebar button {
+  display: flex;
+  align-items: center;
+  width: 150px;
+  height: 28px;
+  margin: 0 10px 3px;
+  padding: 0 8px;
+  gap: 8px;
+  color: #a0aabb;
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+  text-align: left;
+}
+
+.nexus-cosmetics-sidebar button[aria-selected='true'] {
+  background: #2b4777e0;
+  color: #d6e8ff;
+}
+
+.nexus-cosmetics-sidebar button:hover {
+  background: #1b2637a0;
+}
+
+.nexus-cosmetics-sidebar button img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.nexus-cosmetics-count {
+  margin-left: auto;
+  min-width: 14px;
+  height: 14px;
+  text-align: center;
+  background: #2863c7;
+  color: white;
+  border-radius: 7px;
+  line-height: 14px;
+}
+
+.nexus-cosmetics-sidebar button[aria-selected='true'] .nexus-cosmetics-count {
+  background: #3478ea;
+}
+
+.nexus-cosmetics-header {
+  position: absolute;
+  top: 0;
+  left: 170px;
+  right: 0;
+  height: 64px;
+  border-bottom: 1px solid #242e40;
+  padding: 12px 22px;
+}
+
+.nexus-cosmetics-header h4 {
+  font: bold 11px/1.3 monospace;
+  margin: 0 0 5px;
+  color: white;
+}
+
+.nexus-cosmetics-header p {
+  margin: 0;
+  font: 9px/1.4 monospace;
+  color: #8a96aa;
+}
+
+.nexus-cosmetics-demo-label {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: #8a96aa;
+}
+
+.nexus-cosmetics-grid {
+  position: absolute;
+  left: 170px;
+  right: 0;
+  top: 78px;
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.nexus-cosmetic-card {
+  width: 116px;
+  height: 116px;
+  position: relative;
+  border: 1px solid #384357;
+  border-radius: 6px;
+  background: #121927;
+}
+
+.nexus-cosmetic-card:hover {
+  background: #19263a;
+  border-color: #5d82bc;
+}
+
+.nexus-cosmetic-card.is-equipped {
+  border-color: #45d483;
+}
+
+.nexus-cosmetic-card .nexus-cosmetic-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  color: #f2f5fa;
+  background: transparent;
+  padding: 0;
+  border-radius: 5px;
+}
+
+.nexus-cosmetic-art {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 100px;
+  height: 52px;
+  background: #0b101a;
+  border-radius: 4px;
+}
+
+.nexus-cosmetic-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.nexus-cosmetic-name {
+  position: absolute;
+  top: 66px;
+  left: 4px;
+  right: 4px;
+  text-align: center;
+  font: 9px/1.3 monospace;
+}
+
+.nexus-cosmetic-ownership {
+  position: absolute;
+  top: 82px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #76d9a1;
+  font: 9px/1 NexusSmallCaps, sans-serif;
+}
+
+.nexus-cosmetic-state {
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+  right: 4px;
+  height: 16px;
+  padding-top: 3px;
+  border-radius: 5px;
+  background: #b94d5c;
+  color: white;
+  text-align: center;
+  font: 9px/1 NexusSmallCaps, sans-serif;
+}
+
+.is-equipped .nexus-cosmetic-state {
+  color: #092717;
+  background: #78dca0;
+}
+
+.nexus-cosmetic-card .nexus-cosmetic-favorite {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 18px;
+  height: 18px;
+  color: #69778d;
+  background: #0b101acc;
+  border: 0;
+  border-radius: 3px;
+  font: 12px/1 system-ui, sans-serif;
+}
+
+.nexus-cosmetic-card .nexus-cosmetic-favorite[aria-pressed='true'] {
+  color: #ffd36a;
+}
+
+.nexus-cosmetics-details {
+  position: absolute;
+  top: 210px;
+  left: 188px;
+  right: 18px;
+  min-height: 103px;
+  border: 1px solid #273247;
+  border-radius: 6px;
+  background: #0d1420;
+  padding: 10px 12px 10px 100px;
+}
+
+.nexus-cosmetics-details>img {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.nexus-cosmetics-details h5 {
+  font: bold 10px/1.3 monospace;
+  color: #f2f5fa;
+  margin: 0 0 6px;
+}
+
+.nexus-cosmetics-details p {
+  font: 9px/1.5 monospace;
+  color: #a0aabb;
+  margin: 0 0 5px;
+}
+
+.nexus-cosmetics-details .nexus-cosmetics-hint {
+  color: #76d9a1;
+}
+
+.nexus-cosmetics-footer {
+  position: absolute;
+  left: 170px;
+  right: 0;
+  bottom: 0;
+  height: 34px;
+  border-top: 1px solid #242e40;
+  padding: 11px 18px;
+  color: #68768c;
+}
+
+.nexus-cosmetics-caption {
+  margin: 0;
+  padding: 10px 12px 12px;
+  font: 11px/1.6 system-ui, sans-serif;
+  color: #a7b3ca;
+}
+
+.nexus-cosmetics-status {
+  margin: 0;
+  padding: 0 12px 12px;
+  min-height: 25px;
+  color: #b8c5d8;
+  font: 11px/1.4 system-ui, sans-serif;
+}
+
+.nexus-cosmetics-dialog {
+  width: min(1000px, 96vw);
+  max-width: 96vw;
+  max-height: 95dvh;
+  padding: 0;
+  background: #10131c;
+  color: white;
+  border: 1px solid #384357;
+  border-radius: 14px;
+}
+
+.nexus-cosmetics-dialog::backdrop {
+  background: #05080ee6;
+  backdrop-filter: blur(8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexus-cosmetics-preview * {
+    transition: none;
+  }
+}
+
+[data-cosmetics-tabs] {
+  height: 265px;
+  overflow-y: auto;
+  scrollbar-color: #3478ea #121827;
+  scrollbar-width: thin;
+}
+
+.nexus-nametag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #beffdf;
+  font-size: 10px;
+}
+
+.nexus-cosmetics-details>.nexus-nametag {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 80px;
+  height: 80px;
+}
+
+.is-locked .nexus-cosmetic-ownership {
+  color: #ff8994;
+}
+
+.nexus-empty {
+  color: #a0aabb;
+  padding: 30px;
+}
+
+.nexus-cosmetic-name {
+  font-size: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

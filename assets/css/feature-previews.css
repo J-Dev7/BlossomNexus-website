@@ -1,0 +1,366 @@
+@font-face {
+  font-family: NexusSmallCaps;
+  src: url('../previews/nexus-smallcaps.woff') format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.nexus-settings-preview .nexus-settings-card h3,
+.nexus-settings-preview .nexus-settings-card-badge,
+.nexus-settings-preview .nexus-settings-detail h3 {
+  font-family: NexusSmallCaps, sans-serif;
+}
+
+.nexus-interactive {
+  border: 1px solid #ffffff24;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #10131c;
+  color: #e9edf5;
+}
+
+.nexus-demo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  padding: 12px;
+}
+
+.nexus-demo-controls[hidden] {
+  display: none;
+}
+
+.nexus-demo-controls button,
+.nexus-demo-controls select,
+.nexus-demo-controls input {
+  border: 1px solid #ffffff30;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #1c2330;
+  color: #e9edf5;
+  font: 12px/1.3 system-ui, sans-serif;
+}
+
+.nexus-demo-controls button {
+  cursor: pointer;
+}
+
+.nexus-demo-controls button[aria-pressed='true'] {
+  color: #0a1519;
+  background: #64dded;
+  border-color: #64dded;
+}
+
+.nexus-interactive button:focus-visible,
+.nexus-interactive select:focus-visible {
+  outline: 2px solid #a1f7ff;
+  outline-offset: 2px;
+}
+
+.nexus-demo-caption {
+  margin: 0;
+  padding: 0 14px 14px;
+  font: 12px/1.6 system-ui, sans-serif;
+  color: #a7b3ca;
+}
+
+.nexus-mining-art {
+  width: 100%;
+  display: block;
+  aspect-ratio: 640 / 250;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+
+.nexus-mining-copy {
+  padding: 0 14px 14px;
+}
+
+.nexus-mining-copy h4 {
+  font-size: 15px;
+  color: #e9edf5;
+  margin: 5px 0 10px;
+}
+
+.nexus-mining-copy p {
+  color: #b9c3d8;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+.nexus-mining-labels {
+  display: flex;
+  justify-content: space-around;
+  gap: 6px;
+  padding: 0 8px 12px;
+  color: #64dded;
+  font: 10px/1.4 system-ui, sans-serif;
+  text-align: center;
+}
+
+.nexus-demo-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(#0b111a50, #0b111a70), url('../showcase/nexus-title.png') center / cover;
+}
+
+.nexus-demo-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+
+.nexus-toast-stage {
+  position: relative;
+  min-height: 260px;
+  background: linear-gradient(#101722aa, #101722aa), url('../showcase/nexus-title.png') center / cover;
+  overflow: hidden;
+}
+
+.nexus-toast-frame {
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+
+.nexus-toast-scale {
+  position: absolute;
+  top: 48px;
+  right: 16px;
+  width: 280px;
+  transform: scale(var(--nexus-toast-scale, 1));
+  transform-origin: top right;
+}
+
+.nexus-toast {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 280px;
+  min-height: 78px;
+  padding: 10px 16px 12px 43px;
+  background: #16161c;
+  border-left: 4px solid #45a7e8;
+  color: white;
+  font: 9px/1.45 monospace;
+  animation: nexus-toast-enter 300ms cubic-bezier(.22, .7, .25, 1) both;
+}
+
+.nexus-toast.message,
+.nexus-toast.job,
+.nexus-toast.payment {
+  background: #16181cf0;
+  border-left: 0;
+  border-top: 2px solid #55ddee;
+}
+
+.nexus-toast.mining,
+.nexus-toast.success {
+  border-left-color: #36b67a;
+}
+
+.nexus-toast h4 {
+  font: bold 9px/1.4 monospace;
+  margin: 0 0 10px;
+  color: white;
+  padding-right: 4px;
+}
+
+.nexus-toast p {
+  font: 9px/1.5 monospace;
+  margin: 0 0 8px;
+  color: #d7dadf;
+}
+
+.nexus-toast>img {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  left: 7px;
+  top: 10px;
+}
+
+.nexus-toast.job h4 {
+  color: #ffd95a;
+}
+
+.nexus-toast.payment h4,
+.nexus-toast .nexus-toast-green {
+  color: #70e890;
+}
+
+.nexus-toast-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.nexus-toast-actions button {
+  font: 9px/1.3 monospace;
+  color: #f4f1f0;
+  background: #302d2d70;
+  border: 0;
+  border-bottom: 1px solid #55ddee;
+  min-width: 58px;
+  height: 20px;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.nexus-toast button[data-toast-close] {
+  position: absolute;
+  top: 3px;
+  right: 6px;
+  color: #ff7777;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font: bold 12px monospace;
+}
+
+.nexus-toast .nexus-toast-divider {
+  height: 1px;
+  margin: 0 0 6px;
+  background: #6b6b7780;
+}
+
+.nexus-toast-status {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  color: #b5c4d4;
+  font: 11px/1.4 system-ui, sans-serif;
+  margin: 0;
+}
+
+.nexus-toast-reply {
+  display: flex;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.nexus-toast-reply[hidden] {
+  display: none;
+}
+
+.nexus-toast-reply input {
+  min-width: 0;
+  flex: 1;
+  background: #1c2330;
+  border: 1px solid #ffffff30;
+  border-radius: 6px;
+  padding: 8px;
+  color: #e9edf5;
+  font: 12px system-ui, sans-serif;
+}
+
+.nexus-feature-link {
+  display: inline-block;
+  color: #e8be68;
+  font-weight: 650;
+  margin-top: 12px;
+}
+
+.nexus-latest {
+  padding: 28px;
+  background: #19191e;
+  border: 1px solid #ffffff18;
+  border-radius: 14px;
+}
+
+.nexus-release-meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  color: #b3b1b8;
+  font-size: 12px;
+  margin: 0 0 14px;
+  overflow-wrap: anywhere;
+}
+
+.nexus-release h3,
+.nexus-release h2 {
+  color: #f4f1f0;
+}
+
+.nexus-release ul {
+  color: #c7c5cd;
+  line-height: 1.7;
+  padding-left: 22px;
+  margin: 14px 0;
+}
+
+.nexus-release ul ul {
+  margin: 5px 0;
+}
+
+.nexus-release-status {
+  color: #a4a1ab;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+.nexus-changelog-entry {
+  margin-bottom: 20px;
+  padding: 28px;
+  background: #19191e;
+  border: 1px solid #ffffff18;
+  border-radius: 14px;
+}
+
+.nexus-changelog-entry summary {
+  cursor: pointer;
+  color: #f4f1f0;
+  font-size: 20px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.nexus-changelog-entry time {
+  color: #b3b1b8;
+}
+
+.nexus-related-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.nexus-tab-guide {
+  font-size: 11px;
+  color: #a7b3ca;
+  padding: 0 14px 8px;
+  margin: 0;
+}
+
+@keyframes nexus-toast-enter {
+  from {
+    transform: translateX(300px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 360px) {
+  .nexus-toast {
+    width: calc(100% - 16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexus-toast {
+    animation: none;
+  }
+}

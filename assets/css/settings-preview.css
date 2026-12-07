@@ -1,0 +1,468 @@
+.nexus-settings-preview {
+  --nexus-accent: #55ddee;
+  color: #f4f1f0;
+  overflow: hidden;
+  background: #101116;
+  border: 1px solid #ffffff24;
+  border-radius: 14px;
+}
+
+.nexus-settings-preview * {
+  box-sizing: border-box;
+}
+
+.nexus-settings-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  color: #b9b5b5;
+  font: 11px/1.4 system-ui, sans-serif;
+}
+
+.nexus-settings-preview .nexus-expand,
+.nexus-settings-preview .nexus-close {
+  color: #e6f7fa;
+  border: 1px solid #ffffff30;
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: #ffffff08;
+  cursor: pointer;
+  font: 12px/1.3 system-ui, sans-serif;
+}
+
+.nexus-settings-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.nexus-settings-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 420px;
+  transform: scale(var(--nexus-screen-scale, 1));
+  transform-origin: top left;
+  font: 9px/1 monospace;
+  color: #f4f1f0;
+  background: linear-gradient(#0009, #0009), url('../showcase/nexus-title.png') center / cover;
+  isolation: isolate;
+}
+
+.nexus-settings-screen button,
+.nexus-settings-screen input,
+.nexus-settings-screen output {
+  font: inherit;
+  color: inherit;
+}
+
+.nexus-settings-screen button {
+  cursor: pointer;
+}
+
+.nexus-settings-screen button:focus-visible,
+.nexus-settings-screen input:focus-visible {
+  outline: 1px solid #55ddee;
+  outline-offset: 2px;
+}
+
+.nexus-settings-title {
+  position: absolute;
+  top: 8px;
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+}
+
+.nexus-settings-search {
+  position: absolute;
+  left: 8px;
+  top: 3px;
+  width: 120px;
+  height: 18px;
+  border: 0;
+  border-bottom: 1px solid #6c666780;
+  background: #302d2d30;
+  padding: 3px 5px;
+}
+
+.nexus-settings-search::placeholder {
+  color: #b9b5b5;
+  opacity: 1;
+}
+
+.nexus-settings-tabs {
+  position: absolute;
+  top: 23px;
+  left: 6px;
+  right: 6px;
+  height: 32px;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 8px 5px;
+  margin: 0 18px;
+  border-block: 1px solid #55ddee;
+  scrollbar-width: thin;
+  scrollbar-color: #55ddee #15161b;
+}
+
+.nexus-settings-tabs::-webkit-scrollbar {
+  height: 5px;
+}
+
+.nexus-settings-tabs::-webkit-scrollbar-thumb {
+  background: #55ddee;
+  border-radius: 3px;
+}
+
+.nexus-settings-tabs::-webkit-scrollbar-track {
+  background: #15161b;
+}
+
+.nexus-settings-screen .nexus-tab-arrow {
+  position: absolute;
+  top: 25px;
+  width: 17px;
+  height: 22px;
+  border: 0;
+  color: #55ddee;
+  background: #111114d9;
+  font-size: 15px;
+}
+
+.nexus-tab-prev {
+  left: 6px;
+}
+
+.nexus-tab-next {
+  right: 6px;
+}
+
+.nexus-settings-preview .nexus-settings-content {
+  top: 76px;
+}
+
+.hero-frame:has(.nexus-settings-preview) {
+  transform: none;
+}
+
+.nexus-settings-tabs button {
+  flex: 0 0 auto;
+  min-width: 66px;
+  height: 20px;
+  padding: 0 12px;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  white-space: nowrap;
+}
+
+.nexus-settings-tabs button[aria-selected='true'] {
+  color: #55ddee;
+  border-color: #55ddee;
+  background: #49494970;
+}
+
+.nexus-settings-tabs button:hover {
+  background: #3b3b3b59;
+}
+
+.nexus-settings-content {
+  position: absolute;
+  inset: 68px 0 30px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #43c6d8 #111114;
+  scrollbar-width: thin;
+}
+
+.nexus-settings-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: start;
+  width: 466px;
+  gap: 8px;
+  margin: 16px auto;
+}
+
+.nexus-settings-card {
+  position: relative;
+  flex: 0 0 150px;
+  height: 128px;
+  border: 1px solid #29292f;
+  border-radius: 10px;
+  background: #111114f2;
+  text-align: center;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.nexus-settings-card::before {
+  content: '';
+  position: absolute;
+  inset: -14px;
+  z-index: -1;
+  background: url('../settings/card_shadow.png') center / 100% 100%;
+  pointer-events: none;
+}
+
+.nexus-settings-card:hover,
+.nexus-settings-card:focus-within {
+  border-color: #d0ab4d;
+  box-shadow: 0 0 0 2px #d0ab4d28;
+}
+
+.nexus-settings-card-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  margin: 5px auto 6px;
+  display: block;
+}
+
+.nexus-settings-card h3 {
+  font: 9px/10px monospace;
+  font-weight: normal;
+  margin: 0 7px;
+  min-height: 10px;
+  color: white;
+}
+
+.nexus-settings-card-description {
+  margin: 3px 11px 0;
+  padding-top: 5px;
+  border-top: 1px solid #29292fb0;
+  color: #b9b5b5;
+  font: 9px/9px monospace;
+}
+
+.nexus-settings-card-badge {
+  position: absolute;
+  bottom: 29px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  white-space: nowrap;
+  height: 16px;
+  padding: 0 6px;
+  border-radius: 6px;
+  background: #1b1b20;
+  color: white;
+}
+
+.nexus-settings-card-badge img {
+  width: 9px;
+  height: 9px;
+}
+
+.nexus-settings-screen .nexus-modern-button {
+  height: 18px;
+  color: white;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #6c666780;
+  border-radius: 2px 2px 0 0;
+  padding: 0 5px;
+}
+
+.nexus-modern-button:hover {
+  background: #3b3b3b59;
+  border-color: #eed0ca;
+}
+
+.nexus-settings-card .nexus-modern-button {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 6px;
+  height: 17px;
+  width: 120px;
+}
+
+.nexus-settings-grid.is-category-grid {
+  width: 519px;
+  gap: 12px;
+}
+
+.is-category-grid .nexus-settings-card {
+  flex-basis: 165px;
+  height: 146px;
+}
+
+.is-category-grid .nexus-settings-card-icon {
+  width: 32px;
+  height: 32px;
+  margin-top: 7px;
+}
+
+.is-category-grid .nexus-settings-card .nexus-modern-button {
+  left: 15px;
+  right: 15px;
+  width: 133px;
+}
+
+.nexus-settings-done {
+  position: absolute;
+  left: 225px;
+  bottom: 4px;
+  width: 190px;
+}
+
+.nexus-settings-detail {
+  padding: 0 20px 18px 128px;
+}
+
+.nexus-settings-detail .nexus-back {
+  width: 190px;
+  display: block;
+  margin: 0 0 8px auto;
+}
+
+.nexus-settings-detail h3 {
+  font: bold 9px/1 monospace;
+  color: #55ddee;
+  margin: 10px 0 7px;
+  padding-top: 5px;
+}
+
+.nexus-setting-row {
+  display: flex;
+  min-height: 19px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.nexus-setting-row>label {
+  font: 9px/1 monospace;
+  margin: 0;
+  max-width: 280px;
+}
+
+.nexus-setting-control {
+  width: 190px;
+  flex: 0 0 190px;
+  min-height: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.nexus-setting-row input[type='checkbox'] {
+  appearance: none;
+  width: 30px;
+  height: 14px;
+  flex: 0 0 30px;
+  margin: 0;
+  cursor: pointer;
+  background: url('../settings/modern_switch_thumb.png') 2px center / 10px 10px no-repeat, url('../settings/modern_switch_track_off.png') center / 100% 100% no-repeat;
+}
+
+.nexus-setting-row input[type='checkbox']:checked {
+  background-image: url('../settings/modern_switch_thumb.png'), url('../settings/modern_switch_track_on.png');
+  background-position: 18px center, center;
+}
+
+.nexus-setting-row input[type='range'] {
+  appearance: none;
+  width: 130px;
+  height: 1px;
+  background: #43c6d8;
+  margin: 0;
+  cursor: pointer;
+}
+
+.nexus-setting-row input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 8px;
+  height: 8px;
+  background: url('../settings/modern_slider_thumb.png') center / contain;
+  border: 0;
+}
+
+.nexus-setting-row input[type='range']::-moz-range-thumb {
+  width: 8px;
+  height: 8px;
+  background: url('../settings/modern_slider_thumb.png') center / contain;
+  border: 0;
+}
+
+.nexus-setting-row output {
+  min-width: 40px;
+  text-align: right;
+}
+
+.nexus-setting-control>button {
+  width: 190px;
+}
+
+.nexus-settings-screen button:disabled {
+  color: #888;
+  cursor: default;
+}
+
+.nexus-settings-empty {
+  text-align: center;
+  color: #b9b5b5;
+  padding: 30px;
+  font: 9px/1.5 monospace;
+}
+
+.nexus-settings-caption {
+  font: 11px/1.6 system-ui, sans-serif;
+  color: #a7b3ca;
+  padding: 10px 14px 14px;
+  margin: 0;
+}
+
+.nexus-settings-dialog {
+  padding: 0;
+  width: min(1200px, 96vw);
+  max-width: 96vw;
+  max-height: 95dvh;
+  border: 1px solid #ffffff30;
+  border-radius: 14px;
+  background: #101116;
+  color: white;
+}
+
+.nexus-settings-dialog::backdrop {
+  background: #05080ee6;
+  backdrop-filter: blur(8px);
+}
+
+.nexus-settings-dialog .nexus-settings-viewport {
+  width: 100%;
+}
+
+.nexus-settings-dialog .nexus-close {
+  margin-left: auto;
+}
+
+.nexus-settings-closed {
+  position: absolute;
+  inset: 0;
+  background: #111114c9;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.nexus-settings-closed[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexus-settings-preview * {
+    transition: none;
+  }
+}

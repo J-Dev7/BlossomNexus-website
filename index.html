@@ -1,16 +1,20 @@
 <!doctype html>
 <html lang="en">
  <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <meta content="A modern client-side companion website for Blossom Nexus." name="description"/>
-  <meta content="#101014" name="theme-color"/>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="A modern client-side companion website for Blossom Nexus." name="description">
+  <meta content="#101014" name="theme-color">
   <title>
    Home | Blossom Nexus
   </title>
-  <link href="https://cdn.jsdelivr.net" rel="preconnect"/>
-  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
-  <link href="assets/css/site.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net" rel="preconnect">
+  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
+  <link href="assets/css/site.css" rel="stylesheet">
+  <link href="assets/css/showcase.css" rel="stylesheet">
+ <link href="assets/css/settings-preview.css" rel="stylesheet">
+ <link href="assets/css/feature-previews.css" rel="stylesheet">
+ <link href="assets/css/cosmetics-preview.css" rel="stylesheet">
  </head>
  <body class="d-flex flex-column min-vh-100">
   <a class="skip-link" href="#main-content">
@@ -60,11 +64,12 @@
         Documentation
        </a>
       </li>
-     </ul>
+     <li class="nav-item"><a href="privacy.html" class="nav-link">Privacy</a></li>
+</ul>
      <a class="btn btn-gold btn-sm ms-lg-3 mt-3 mt-lg-0" href="download.html">
       Get Nexus
       <span aria-hidden="true">
-       &nearrow;
+       ↗
       </span>
      </a>
     </div>
@@ -84,7 +89,7 @@
        </div>
        <h1 class="hero-title">
         Your world.
-        <br/>
+        <br>
         <span>
          More connected.
         </span>
@@ -96,13 +101,13 @@
         <a class="btn btn-gold btn-lg" href="download.html">
          Explore downloads
          <span aria-hidden="true">
-          &nearrow;
+          ↗
          </span>
         </a>
         <a class="btn btn-quiet btn-lg" href="features.html">
          Discover features
          <span aria-hidden="true">
-          &rarr;
+          →
          </span>
         </a>
        </div>
@@ -133,31 +138,13 @@
           </i>
          </span>
          <span>
-          NEXUS / CLIENT EXPERIENCE
+          NEXUS / MODERN SETTINGS
          </span>
          <span>
           ◇
          </span>
         </div>
-        <div aria-label="BLOSSOM NEXUS graphic" class="visual-panel hero-visual" role="img">
-         <span class="visual-outline">
-         </span>
-         <div class="visual-center">
-          <span aria-hidden="true" class="visual-icon">
-           ▧
-          </span>
-          <strong>
-           BLOSSOM NEXUS
-          </strong>
-          <small>
-           CLIENT EXPERIENCE
-          </small>
-         </div>
-         <span class="visual-corner visual-corner-a">
-         </span>
-         <span class="visual-corner visual-corner-b">
-         </span>
-        </div>
+        <div data-nexus-settings></div>
         <div class="frame-foot">
          <span>
           BLOSSOM NEXUS
@@ -239,7 +226,7 @@
       <a class="inline-link" href="features.html">
        See all features
        <span aria-hidden="true">
-        &nearrow;
+        ↗
        </span>
       </a>
      </div>
@@ -251,28 +238,10 @@
           01 / FEATURE
          </span>
          <span class="arrow-mark">
-          &nearrow;
+          ↗
          </span>
         </div>
-        <div aria-label="Cooldown Tracking graphic" class="visual-panel feature-visual" role="img">
-         <span class="visual-outline">
-         </span>
-         <div class="visual-center">
-          <span aria-hidden="true" class="visual-icon">
-           ▧
-          </span>
-          <strong>
-           Cooldown Tracking
-          </strong>
-          <small>
-           ITEM READINESS
-          </small>
-         </div>
-         <span class="visual-corner visual-corner-a">
-         </span>
-         <span class="visual-corner visual-corner-b">
-         </span>
-        </div>
+        <div data-nexus-showcase></div>
         <div class="feature-copy">
          <h3>
           Cooldown Tracking
@@ -290,28 +259,10 @@
           02 / FEATURE
          </span>
          <span class="arrow-mark">
-          &nearrow;
+          ↗
          </span>
         </div>
-        <div aria-label="Mining Mode graphic" class="visual-panel feature-visual" role="img">
-         <span class="visual-outline">
-         </span>
-         <div class="visual-center">
-          <span aria-hidden="true" class="visual-icon">
-           ▧
-          </span>
-          <strong>
-           Mining Mode
-          </strong>
-          <small>
-           OVERWORLD / NETHER
-          </small>
-         </div>
-         <span class="visual-corner visual-corner-a">
-         </span>
-         <span class="visual-corner visual-corner-b">
-         </span>
-        </div>
+        <div data-nexus-mining></div>
         <div class="feature-copy">
          <h3>
           Mining Mode
@@ -329,34 +280,16 @@
           03 / FEATURE
          </span>
          <span class="arrow-mark">
-          &nearrow;
+          ↗
          </span>
         </div>
-        <div aria-label="Custom HUDs graphic" class="visual-panel feature-visual" role="img">
-         <span class="visual-outline">
-         </span>
-         <div class="visual-center">
-          <span aria-hidden="true" class="visual-icon">
-           ▧
-          </span>
-          <strong>
-           Custom HUDs
-          </strong>
-          <small>
-           YOUR LAYOUT
-          </small>
-         </div>
-         <span class="visual-corner visual-corner-a">
-         </span>
-         <span class="visual-corner visual-corner-b">
-         </span>
-        </div>
+        <div data-nexus-cosmetics></div>
         <div class="feature-copy">
          <h3>
-          Custom HUDs
+          Nexus Cosmetics
          </h3>
          <p>
-          Arrange the information that matters most to your playstyle.
+          Explore 17 cosmetic categories, inspect selected catalog examples, and try equipping your favorites.
          </p>
         </div>
        </article>
@@ -364,48 +297,16 @@
      </div>
     </div>
    </section>
-   <section class="section-space section-darker">
+   <section class="section-space section-darker" id="latest-update">
     <div class="container">
-     <div class="row align-items-center g-5">
-      <div class="col-lg-6">
-       <div aria-label="Settings &amp; Controls graphic" class="visual-panel showcase-visual" role="img">
-        <span class="visual-outline">
-        </span>
-        <div class="visual-center">
-         <span aria-hidden="true" class="visual-icon">
-          ▧
-         </span>
-         <strong>
-          Settings &amp; Controls
-         </strong>
-         <small>
-          YOUR EXPERIENCE
-         </small>
-        </div>
-        <span class="visual-corner visual-corner-a">
-        </span>
-        <span class="visual-corner visual-corner-b">
-        </span>
-       </div>
-      </div>
-      <div class="col-lg-6">
-       <p class="kicker">
-        MAKE IT YOURS
-       </p>
-       <h2 class="section-title">
-        A companion that fits your playstyle.
-       </h2>
-       <p class="section-subtitle mb-4">
-        Customize how Nexus looks and behaves, from on-screen information to personal preferences.
-       </p>
-       <a class="inline-link" href="docs.html">
-        Explore the documentation
-        <span aria-hidden="true">
-         &nearrow;
-        </span>
-       </a>
-      </div>
+     <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+      <div>
+<p class="kicker">WHAT'S NEW</p>
+<h2 class="section-title">Latest Nexus update.</h2>
+</div>
+      <a class="inline-link" href="changelog.html">All release notes →</a>
      </div>
+     <div data-nexus-updates="latest" aria-live="polite"></div>
     </div>
    </section>
    <section class="section-space">
@@ -423,7 +324,7 @@
        </p>
       </div>
       <a class="btn btn-gold btn-lg flex-shrink-0" href="download.html">
-       Visit downloads &nearrow;
+       Visit downloads ↗
       </a>
      </div>
     </div>
@@ -461,24 +362,32 @@
       <a href="docs.html">
        Documentation
       </a>
-     </div>
+     <a href="privacy.html">Privacy</a>
+</div>
     </div>
     <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
      <span>
-      &copy;
+      ©
       <span id="year">
       </span>
       Blossom Nexus
      </span>
      <span>
-      Independent community project &middot; Not affiliated with Mojang or Microsoft
+      Independent community project · Not affiliated with Mojang or Microsoft
      </span>
     </div>
    </div>
   </footer>
   <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
   </script>
-  <script defer="" src="assets/js/site.js">
+  <script defer src="assets/js/site.js">
   </script>
+  <script src="assets/js/showcase.js"></script>
+ <script src="assets/settings/settings-data.js"></script>
+ <script src="assets/js/settings-preview.js"></script>
+ <script src="assets/js/feature-previews.js"></script>
+ <script src="assets/js/cosmetics-preview.js"></script>
+ <script src="assets/js/updates-data.js"></script>
+ <script src="assets/js/updates.js"></script>
  </body>
 </html>
