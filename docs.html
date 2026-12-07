@@ -1,243 +1,540 @@
 <!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1" name="viewport">
-  <meta content="A modern client-side companion website for Blossom Nexus." name="description">
-  <meta content="#101014" name="theme-color">
-  <title>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="Learn Blossom Nexus setup, HUD Builder layers and live data, cloud backups, cosmetics, commands, and first-time player FAQs." name="description">
+    <meta content="#101014" name="theme-color">
+    <title>
    Documentation | Blossom Nexus
   </title>
-  <link href="https://cdn.jsdelivr.net" rel="preconnect">
-  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
-  <link href="assets/css/site.css" rel="stylesheet">
- </head>
- <body class="d-flex flex-column min-vh-100">
-  <a class="skip-link" href="#main-content">
+    <link href="https://cdn.jsdelivr.net" rel="preconnect">
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
+    <link href="assets/css/site.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/docs.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="skip-link" href="#main-content">
    Skip to content
   </a>
-  <nav aria-label="Main navigation" class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
-   <div class="container">
-    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
-     <span aria-hidden="true" class="brand-symbol">
+    <nav aria-label="Main navigation" class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span aria-hidden="true" class="brand-symbol">
       ✦
      </span>
-     <span>
+          <span>
       BLOSSOM
       <strong>
        NEXUS
       </strong>
+          </span>
+        </a>
+        <button aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#siteNav" data-bs-toggle="collapse" type="button">
+          <span class="navbar-toggler-icon">
      </span>
-    </a>
-    <button aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#siteNav" data-bs-toggle="collapse" type="button">
-     <span class="navbar-toggler-icon">
-     </span>
-    </button>
-    <div class="collapse navbar-collapse" id="siteNav">
-     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-      <li class="nav-item">
-       <a class="nav-link" href="index.html">
+        </button>
+        <div class="collapse navbar-collapse" id="siteNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
         Home
        </a>
-      </li>
-      <li class="nav-item">
-       <a class="nav-link" href="features.html">
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="features.html">
         Features
        </a>
-      </li>
-      <li class="nav-item">
-       <a class="nav-link" href="download.html">
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="download.html">
         Download
        </a>
-      </li>
-      <li class="nav-item">
-       <a class="nav-link" href="changelog.html">
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="changelog.html">
         Changelog
        </a>
-      </li>
-      <li class="nav-item">
-       <a aria-current="page" class="nav-link active" href="docs.html">
+            </li>
+            <li class="nav-item">
+              <a aria-current="page" class="nav-link active" href="docs.html">
         Documentation
        </a>
-      </li>
-     <li class="nav-item"><a href="privacy.html" class="nav-link">Privacy</a></li>
-</ul>
-     <a class="btn btn-gold btn-sm ms-lg-3 mt-3 mt-lg-0" href="download.html">
+            </li>
+            <li class="nav-item">
+              <a href="privacy.html" class="nav-link">Privacy</a>
+            </li>
+          </ul>
+          <a class="btn btn-gold btn-sm ms-lg-3 mt-3 mt-lg-0" href="download.html">
       Get Nexus
       <span aria-hidden="true">
        ↗
       </span>
-     </a>
-    </div>
-   </div>
-  </nav>
-  <main class="flex-grow-1" id="main-content">
-   <section class="inner-hero">
-    <div class="container">
-     <p class="kicker">
-      HELP &amp; GUIDES
-     </p>
-     <h1 class="display-title">
-      Documentation.
-     </h1>
-     <p class="lead-copy">
-      Straightforward guides for installation, configuration, and making the most of Nexus.
-     </p>
-    </div>
-   </section>
-   <section class="section-space">
-    <div class="container">
-     <div class="row g-4">
-      <div class="col-lg-4">
-       <nav aria-label="Documentation sections" class="docs-nav panel p-3">
-        <span class="kicker d-block px-3 pt-3">
-         ON THIS PAGE
-        </span>
-        <a href="#getting-started">
-         Getting started
-         <span>
-          ↗
-         </span>
-        </a>
-        <a href="#customize">
-         Personalizing Nexus
-         <span>
-          ↗
-         </span>
-        </a>
-        <a href="#faq">
-         Common questions
-         <span>
-          ↗
-         </span>
-        </a>
-       </nav>
+          </a>
+        </div>
       </div>
-      <div class="col-lg-8">
-       <div class="panel p-4 p-lg-5">
-        <section class="doc-section" id="getting-started">
-         <p class="kicker">
-          01 / SETUP
-         </p>
-         <h2 class="h3">
-          Getting started
-         </h2>
-         <p class="muted">
-          Once a compatible build is released, install Fabric and add the Nexus JAR to your Minecraft mods folder. Refer to the release details for the supported versions.
-         </p>
-        </section>
-        <section class="doc-section" id="customize">
-         <p class="kicker">
-          02 / CONFIGURATION
-         </p>
-         <h2 class="h3">
-          Personalizing Nexus
-         </h2>
-         <p class="muted">
-          Use the Nexus settings interface to explore and adjust available HUDs, keybinds, and visual options. Adjust the layout, controls, and notifications to match how you play.
-         </p>
-         <div aria-label="Blossom Nexus settings graphic" class="visual-panel docs-visual" role="img">
-          <div class="visual-center">
-           <strong>
-            Settings &amp; Controls
-           </strong>
-           <small>
-            CUSTOMIZE YOUR EXPERIENCE
-           </small>
+    </nav>
+    <main id="main-content" class="flex-grow-1">
+      <section class="inner-hero docs-hero">
+        <div class="container">
+          <p class="kicker">HELP &amp; GUIDES</p>
+          <h1 class="display-title">Make Nexus yours.</h1>
+          <p class="lead-copy">From your first session to a custom HUD: learn the controls, connect live data, and keep your layouts ready for the next computer.</p>
+          <p class="muted small">Guide updated December 7, 2026</p>
+          <div class="docs-quick-links">
+            <a href="#getting-started">Start here →</a>
+            <a href="#hud-builder">Build a HUD →</a>
+            <a href="#faq">Find an answer →</a>
           </div>
-         </div>
-        </section>
-        <section class="doc-section" id="faq">
-         <p class="kicker">
-          03 / FAQ
-         </p>
-         <h2 class="h3">
-          Common questions
-         </h2>
-         <div class="accordion accordion-flush bn-accordion" id="faqAccordion">
-          <div class="accordion-item">
-           <h3 class="accordion-header">
-            <button aria-controls="faqOne" aria-expanded="true" class="accordion-button" data-bs-target="#faqOne" data-bs-toggle="collapse" type="button">
-             Is Blossom Nexus client-side?
-            </button>
-           </h3>
-           <div class="accordion-collapse collapse show" data-bs-parent="#faqAccordion" id="faqOne">
-            <div class="accordion-body">
-             Yes. Nexus is designed as a client-side Fabric mod.
-            </div>
-           </div>
-          </div>
-          <div class="accordion-item">
-           <h3 class="accordion-header">
-            <button aria-controls="faqTwo" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faqTwo" data-bs-toggle="collapse" type="button">
-             Where will I find release requirements?
-            </button>
-           </h3>
-           <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion" id="faqTwo">
-            <div class="accordion-body">
-             Check the Download page and the official notes for each published release.
-            </div>
-           </div>
-          </div>
-         </div>
-        </section>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-  </main>
-  <footer class="footer mt-auto">
-   <div class="container">
-    <div class="row gy-4 align-items-start">
-     <div class="col-md-6">
-      <a class="footer-brand" href="index.html">
+        </div>
+      </section>
+      <section class="section-space">
+        <div class="container docs-layout">
+          <aside>
+            <nav class="docs-nav panel p-3" aria-label="Documentation sections">
+              <p class="kicker px-3 pt-3">ON THIS PAGE</p>
+              <a href="#getting-started">Getting started<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#customize">Settings &amp; controls<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#hud-builder">HUD Builder<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#live-data">Live data &amp; styling<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#sharing-backups">Sharing &amp; backups<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#feature-guide">Feature guide<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#commands">Useful commands<span aria-hidden="true">↗</span>
+              </a>
+              <a href="#faq">Common questions<span aria-hidden="true">↗</span>
+              </a>
+            </nav>
+          </aside>
+          <article class="docs-content">
+            <section class="panel doc-section p-4 p-lg-5" id="getting-started">
+              <p class="kicker">01 / SETUP</p>
+              <h2>Getting started</h2>
+              <ol class="docs-steps">
+                <li>
+                  <strong>Check the release requirements.</strong> Use the <a href="download.html">Download page</a> and the notes for your chosen build to match the Minecraft version, Fabric Loader, and required dependencies.</li>
+                <li>
+                  <strong>Install in the correct Minecraft profile.</strong> Put the Nexus JAR and required dependencies in that profile’s <code>mods</code> folder, then launch its Fabric installation. Keep one Nexus build in that folder.</li>
+                <li>
+                  <strong>Join BlossomCraft and open settings.</strong> Use <code>/bn settings</code> to review HUDs, keybinds, notifications, and visual options. Server-specific values depend on information Nexus has received in game.</li>
+                <li>
+                  <strong>Choose a comfortable starting layout.</strong> Enable the overlays you need, then use <code>/bn edit</code> to position, scale, fade, or hide them. You can add your own custom HUD later.</li>
+              </ol>
+              <p class="muted">Nexus is a client-side Fabric mod. Other players do not need it for your local HUDs; seeing shared Nexus cosmetics requires a compatible Nexus client and the relevant sharing options.</p>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="customize">
+              <p class="kicker">02 / CONFIGURATION</p>
+              <h2>Settings &amp; controls</h2>
+              <p>Use the Nexus settings interface to adjust available HUDs, keybinds, visual options, and notifications around how you play. Check your current key assignments in Nexus settings or Minecraft’s Controls menu rather than relying on someone else’s bindings.</p>
+              <div class="docs-callout">
+                <h3>Explore the Modern settings interface</h3>
+                <p>The interactive settings preview lives on Home. Browse its categories and expand it there, then use the installed mod for your actual preferences. The website preview is a selected demonstration, not your account or a complete list of the latest controls.</p>
+                <a class="inline-link" href="index.html#settings-preview">Open the settings preview on Home →</a>
+              </div>
+              <p class="muted">Use <code>/bn help</code> for the command list in your installed build. For a visual overview of existing HUDs, notifications, and the Emotes wheel, visit <a href="features.html">Features</a>.</p>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="hud-builder">
+              <p class="kicker">03 / YOUR OWN LAYOUT</p>
+              <h2>Build a HUD from layers</h2>
+              <p>Open <code>/bn hud</code> for the Nexus HUD Builder. A profile holds your custom layout, its layers, and its overall placement. You can create a clean profile or duplicate one before experimenting.</p>
+              <ol class="docs-steps">
+                <li>
+                  <strong>Choose a profile.</strong> In Profiles, select your layout and enable Custom HUD when you want it visible in game.</li>
+                <li>
+                  <strong>Add an element.</strong> Choose Text, Panel, Image, Dynamic List, Status Bar, Divider, or Chat Channels. A new layer opens Live HUD View and appears in the center of the visible preview.</li>
+                <li>
+                  <strong>Connect its content.</strong> Use Data objects for a live source, or write custom text with tokens. Layers → Edit selected layer opens Content, Style, Layout, and Rules.</li>
+                <li>
+                  <strong>Arrange the result.</strong> Drag an unlocked layer in Live HUD View. Drag empty space to pan; use the scroll wheel to enlarge the preview. Right-drag pans when enlarged. Set exact dimensions or use the nudge controls for precise placement.</li>
+                <li>
+                  <strong>Finish the whole HUD.</strong> Add a HUD frame if desired. Use <code>/bn edit</code> to move, scale, fade, or hide the complete custom HUD as one unit.</li>
+              </ol>
+              <p class="muted">The selection outline and alignment guides are editing aids and do not appear in gameplay. The Builder’s Help page includes examples for its tools and token catalog.</p>
+              <div class="docs-callout">
+                <h3>Your existing HUDs still work</h3>
+                <p>Enabling or disabling Custom HUD controls the active custom profile. It does not automatically disable other Nexus overlays. Hide any original HUD you have recreated to avoid showing the same information twice.</p>
+              </div>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="live-data">
+              <p class="kicker">04 / CONTENT &amp; STYLE</p>
+              <h2>Connect live data. Style each detail.</h2>
+              <p>Data objects provide live text, rows, numbers, and progress. Sources include Jobs earnings, balance, votes, cooldowns, rentals, petals, coordinates, network metrics, player status, clock, scoreboard, and feature states. Choose a single field or row when you only want part of a source.</p>
+              <div class="docs-table-wrap">
+                <table class="docs-table">
+                  <caption>Small examples for a custom Text layer</caption>
+                  <thead>
+                    <tr>
+                      <th>Text to enter</th>
+                      <th>What it displays</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <code>{player} · {realm}</code>
+                      </td>
+                      <td>Your player name and current realm.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>X: {x} Y: {y} Z: {z}</code>
+                      </td>
+                      <td>Individual coordinate values.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>Session: {jobs_session_money}</code>
+                      </td>
+                      <td>The session’s money value without the full tracker.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>{realm_votes}</code>
+                      </td>
+                      <td>The current realm’s votes or event status.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>{time_24}</code>
+                      </td>
+                      <td>A local clock in 24-hour format.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Tokens also work in titles, prefixes, suffixes, list filters, and color-rule match values. Unknown tokens stay visible, so check the Data Objects cards and in-game Help for the exact spelling.</p>
+              <ul>
+                <li>
+                  <strong>Text and lists:</strong> customize titles, individual fields, prefix/value/suffix colors, row limits, growth direction, spacing, and Small Caps.</li>
+                <li>
+                  <strong>Gradients:</strong> use two to eight editable color stops, static or animated. Gradient dividers honor the palette, direction, and animation speed.</li>
+                <li>
+                  <strong>HUD frame:</strong> choose exact size, background, border thickness, and rounded corners. Static, Nexus Pulse with custom colors, and Rainbow offer different border styles.</li>
+                <li>
+                  <strong>Layout:</strong> lock layers, reorder overlapping elements, and attach a layer above, below, or beside another so they move together.</li>
+                <li>
+                  <strong>Rules and formulas:</strong> filter lists with Contains or Regex, set colors from matching text, and calculate numeric values from supported source fields. Color rules use the original text before Small Caps conversion.</li>
+              </ul>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="sharing-backups">
+              <p class="kicker">05 / KEEP &amp; SHARE</p>
+              <h2>Choose the right backup</h2>
+              <div class="docs-table-wrap">
+                <table class="docs-table">
+                  <caption>Layouts, images, and preferences travel separately</caption>
+                  <thead>
+                    <tr>
+                      <th>Option</th>
+                      <th>What it carries</th>
+                      <th>Where to use it</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Share code</td>
+                      <td>The selected HUD profile’s layout settings; local image files are excluded.</td>
+                      <td>HUD Builder → Import &amp; export.</td>
+                    </tr>
+                    <tr>
+                      <td>Portable pack</td>
+                      <td>The selected HUD profile and its local images.</td>
+                      <td>HUD Builder → Import &amp; export.</td>
+                    </tr>
+                    <tr>
+                      <td>HUD cloud backup</td>
+                      <td>Your HUD workspace for the authenticated Minecraft account; local image files are excluded.</td>
+                      <td>HUD Builder → Cloud backup.</td>
+                    </tr>
+                    <tr>
+                      <td>Nexus Settings Cloud</td>
+                      <td>Portable Nexus preferences. It does not upload lifetime balances, session history, local image files, or runtime state.</td>
+                      <td>Settings → Data → Cloud Settings.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Cloud actions are manual. Save on one computer, then load on the other using the same Minecraft account. Loading cloud settings replaces matching local preferences; local-only data is preserved. If settings changed on another computer, load the newer cloud version before saving again.</p>
+              <div class="docs-callout">
+                <h3>Moving a HUD with artwork?</h3>
+                <p>Export a portable pack instead of using a share code. Exported packs are saved under your Minecraft profile’s <code>config/blossom-nexus/hud/exports</code> folder. To import in this build, place the pack at <code>config/blossom-nexus/hud/hud-import.nxhudpack</code>, then choose Import portable pack. The input file is removed after a successful import.</p>
+              </div>
+              <p class="muted">Use trusted images you have permission to share. Join BlossomCraft and wait for Nexus authentication before using cloud backups. These actions require account verification and a working connection. Read <a href="privacy.html#cloud-backups">Privacy</a> for what these optional actions send.</p>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="feature-guide">
+              <p class="kicker">06 / EVERYDAY NEXUS</p>
+              <h2>Find the tools you need</h2>
+              <dl class="docs-feature-list">
+                <dt>Jobs, earnings, and ore tracking</dt>
+                <dd>Use Segment controls for a manually started tracking period, Session for the current session, and Lifetime for saved totals. The Ore Tracker follows your configured ores during a segment.</dd>
+                <dt>Cooldowns and notifications</dt>
+                <dd>Choose the HUD layout, item order, sounds, and alert preferences. Message, payment, job, and data-update notifications have their own controls.</dd>
+                <dt>Realm votes and Piñata tools</dt>
+                <dd>Follow realm votes and event status, then configure entity indicators, vouchers, and hit-marker options for events.</dd>
+                <dt>Cosmetics, tool skins, and emotes</dt>
+                <dd>Open <code>/bn cosmetics</code> to browse the catalog and your available items. Ownership, equipped appearance, tool-skin assignment, and sharing preferences are distinct. Configure the Emotes wheel through your in-game options and assigned keybind.</dd>
+                <dt>Chat, advertisements, and histories</dt>
+                <dd>Use chat filters and Public/Marry/Party controls, received-message history, advertisement profiles, Auction House history, and crate pull history. Advertisement profiles are sent manually through their assigned control and have a cooldown.</dd>
+                <dt>Petals, rentals, and the Crate Catalog</dt>
+                <dd>Review realm petal information, create and track item rentals, and browse the published crate catalog with <code>/bn petals</code>, <code>/bn rentals</code>, and <code>/bn crates</code>.</dd>
+                <dt>Inventory tools</dt>
+                <dd>Configure Auto Swapper, Auto Dropper, Slot Filler, and protected inventory slots deliberately. Check their enabled states and protections before using them with valuable items.</dd>
+                <dt>Visuals and comfort</dt>
+                <dd>Adjust Mining Mode, block outlines and overlays, custom tags, crosshair, Double Hotbar, HUD appearance, and visual animation options. Mining Mode changes visibility, not block behavior or lava damage.</dd>
+                <dt>Data and account preferences</dt>
+                <dd>Review Cosmetics Data, Nexus Presence, lifetime balance display, and Cloud Settings separately. A local HUD does not require you to enable every sharing feature.</dd>
+              </dl>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="commands">
+              <p class="kicker">07 / QUICK REFERENCE</p>
+              <h2>Useful commands</h2>
+              <div class="docs-table-wrap">
+                <table class="docs-table">
+                  <caption>Player commands to get started</caption>
+                  <thead>
+                    <tr>
+                      <th>Command</th>
+                      <th>Purpose</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <code>/bn help</code>
+                      </td>
+                      <td>Show the command list for your installed build.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn settings</code>
+                      </td>
+                      <td>Open Nexus settings.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn hud</code>
+                      </td>
+                      <td>Open the HUD Builder.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn edit</code>
+                      </td>
+                      <td>Move, scale, fade, or hide enabled HUDs.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn cosmetics</code>
+                      </td>
+                      <td>Open Nexus Cosmetics.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn totals</code>
+                      </td>
+                      <td>Show saved lifetime totals by realm.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn segments [limit]</code>
+                      </td>
+                      <td>Review completed Jobs segments.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn sessions [limit]</code>
+                      </td>
+                      <td>Review completed Jobs sessions.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn cooldowns refresh</code>
+                      </td>
+                      <td>Refresh the cooldown catalog.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn petals</code>
+                      </td>
+                      <td>Open the petal overview.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn rentals</code>
+                      </td>
+                      <td>Open the rental overview.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn crates</code>
+                      </td>
+                      <td>Open the Crate Catalog.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn claimname scoreboard</code>
+                      </td>
+                      <td>Show the detected claim name beneath the scoreboard World section.</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>/bn claimname bossbar</code>
+                      </td>
+                      <td>Use the default bossbar placement for claim names.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel doc-section p-4 p-lg-5" id="faq">
+              <p class="kicker">08 / FAQ</p>
+              <h2>Common questions</h2>
+              <p class="muted">Answers for your first session and your first custom HUD.</p>
+              <details class="docs-faq">
+                <summary>Is Blossom Nexus client-side?</summary>
+                <div>Yes. Nexus is a client-side Fabric mod. Its local HUDs and settings run on your client. Optional account-backed features use the Nexus backend; review their separate controls in Data settings.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Where do I find release requirements?</summary>
+                <div>Check the <a href="download.html">Download page</a> and the official notes for each published release. Use a build that matches your Minecraft version, Fabric setup, and required dependencies.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>How do I open settings or change a keybind?</summary>
+                <div>Use <code>/bn settings</code>. Review the Nexus Keybinds page and Minecraft Controls for your current assignments. The <a href="index.html#settings-preview">Home settings preview</a> lets you explore a selected example without changing your game.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>What is the difference between /bn hud and /bn edit?</summary>
+                <div>
+                  <code>/bn hud</code> opens the Builder to create and edit layers inside a custom profile. <code>/bn edit</code> changes the position, scale, opacity, or visibility of enabled HUDs, including the complete custom HUD.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why is my custom HUD missing or why do I see duplicate information?</summary>
+                <div>Check that the intended profile is active and Custom HUD is enabled. Check layer visibility, opacity, and overall HUD placement in <code>/bn edit</code>. The built-in HUDs remain independent, so hide an original overlay if your custom layout already replaces it.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Where did the layer I just added go?</summary>
+                <div>New layers appear in the center of the visible Live HUD View, which opens automatically. Look for the selected outline. Pan through empty space for larger layouts, or check Layers for a hidden or locked element.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why does a token stay as text or show no useful value?</summary>
+                <div>An unknown token remains visible. Check its exact spelling in Data Objects or Help. Supported values also depend on the selected source and information Nexus has received from BlossomCraft; joining a realm or using the related feature may be needed before data is available.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Can I show just money, one coordinate, or one realm?</summary>
+                <div>Yes. Select an individual data field or use a focused token such as <code>{jobs_session_money}</code> or <code>{x}</code>. For a Dynamic List, use a Contains filter such as Cherry, or a Regex filter for a more specific selection.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why is my color rule overriding a gradient?</summary>
+                <div>Rules are checked in order and the first match overrides the base color and text gradient. Check the match value, rule order, and whether your prefix or suffix is part of the matching text. Small Caps is applied after matching.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Can I use my own images or animated GIFs?</summary>
+                <div>Yes. Add an Image layer, then open Layers → Edit selected layer → Content → Import image. PNG, JPG, and GIF files are supported. Fit, Stretch, Tile, and Nine-slice control how the artwork scales. Imported artwork stays local unless included in a portable pack.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why is artwork missing after I paste a share code or load a cloud HUD?</summary>
+                <div>Share codes and cloud HUD backups exclude local image files. Move the artwork with an exported portable pack, or import the images on the new computer. Keep a portable copy before replacing a working workspace.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Are HUD backups and Settings Cloud the same thing?</summary>
+                <div>No. HUD Builder → Cloud backup handles the HUD workspace. Data → Cloud Settings handles portable Nexus preferences. Save and restore them separately; neither option transfers local image files.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>What if a cloud save or load fails?</summary>
+                <div>Read the Nexus toast for the failed stage. Join BlossomCraft, wait for Nexus authentication, check your connection, and retry once it is available. If another computer changed your cloud settings, load that version before saving. Local preferences and HUD files remain the place to check when a cloud action cannot complete.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Do Chat Channels buttons work during normal gameplay?</summary>
+                <div>The Builder’s Chat Channels element shows Public, Marry, and Party. Open Minecraft chat to click a channel; outside the chat screen these controls are display-only.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why is the Jobs segment not recording yet?</summary>
+                <div>A segment is manually started through Segment controls or its assigned keybind. Session and Lifetime are separate tracking views. Check the segment’s running or paused state and the information received from the server.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Does equipping a website cosmetic unlock it in Minecraft?</summary>
+                <div>No. Website favorites, equipment, and emote selections are local demonstrations. In-game availability follows your account’s ownership and current catalog. Some publicly listed cosmetics may still be locked.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Why can I not see another player’s cosmetics or emote?</summary>
+                <div>Both clients need compatible Nexus support and the relevant Cosmetics Network and equipped-sharing settings. Check your sharing choices and connection. A website preview does not enable those options or change your account.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>What should I check if cosmetic resources look wrong?</summary>
+                <div>Check for an in-game resource-update notice and follow its download prompt. Confirm the network and account status shown by Nexus. If the problem continues, note your Nexus and Minecraft versions and the exact error; do not share credential or installation-proof files.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Does Mining Mode make lava safe or change ores?</summary>
+                <div>No. Its Overworld and Nether presets change visual presentation to help ores stand out. Improved visibility does not change block behavior, lava damage, or server rules.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>Will cloud settings transfer my earnings or message history?</summary>
+                <div>No. Nexus Settings Cloud excludes lifetime balances, session history, local images, and runtime state. It is a portable-preferences backup, not a full copy of the Minecraft profile. See <a href="privacy.html">Privacy</a> for local data and sharing choices.</div>
+              </details>
+              <details class="docs-faq">
+                <summary>How can I report a problem without exposing private data?</summary>
+                <div>Use Nexus support through your official distribution channel. Include the build, Minecraft version, what you were doing, and the visible error. Remove private messages, personal information, tokens, and credential files from anything you share.</div>
+              </details>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="footer mt-auto">
+      <div class="container">
+        <div class="row gy-4 align-items-start">
+          <div class="col-md-6">
+            <a class="footer-brand" href="index.html">
        ✦ BLOSSOM NEXUS
       </a>
-      <p class="muted small mt-2 mb-0">
+            <p class="muted small mt-2 mb-0">
        A client-side companion built for the BlossomCraft community.
       </p>
-     </div>
-     <div class="col-md-3">
-      <div class="footer-label">
+          </div>
+          <div class="col-md-3">
+            <div class="footer-label">
        EXPLORE
       </div>
-      <a href="features.html">
+            <a href="features.html">
        Features
       </a>
-      <a href="download.html">
+            <a href="download.html">
        Download
       </a>
-     </div>
-     <div class="col-md-3">
-      <div class="footer-label">
+          </div>
+          <div class="col-md-3">
+            <div class="footer-label">
        RESOURCES
       </div>
-      <a href="changelog.html">
+            <a href="changelog.html">
        Changelog
       </a>
-      <a href="docs.html">
+            <a href="docs.html">
        Documentation
       </a>
-     <a href="privacy.html">Privacy</a>
-</div>
-    </div>
-    <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
-     <span>
+            <a href="privacy.html">Privacy</a>
+          </div>
+        </div>
+        <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between gap-2">
+          <span>
       ©
       <span id="year">
       </span>
       Blossom Nexus
      </span>
-     <span>
+          <span>
       Independent community project · Not affiliated with Mojang or Microsoft
      </span>
-    </div>
-   </div>
-  </footer>
-  <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+        </div>
+      </div>
+    </footer>
+    <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
   </script>
-  <script defer src="assets/js/site.js">
+    <script defer src="assets/js/site.js">
   </script>
- </body>
+  </body>
 </html>
